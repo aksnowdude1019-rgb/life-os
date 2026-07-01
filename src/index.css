@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-base text-ink font-sans antialiased;
+    background-image: radial-gradient(
+      circle at 50% -10%,
+      rgba(56, 189, 248, 0.08),
+      transparent 60%
+    );
+    background-attachment: fixed;
+  }
+
+  /* Numbers and stat labels read as a game HUD. */
+  .stat {
+    @apply font-mono tabular-nums tracking-tight;
+  }
+}
+
+@layer utilities {
+  .panel {
+    @apply bg-panel border border-line rounded-xl;
+  }
+}
